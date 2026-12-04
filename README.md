@@ -26,7 +26,8 @@ That's it. This one command:
    comparison totals; failed checks stop the build
 6. Builds the report and opens it in your browser
 
-The first pull takes **15–20 minutes** on a normal connection. Later runs are
+The first pull takes **a few minutes** on a good connection (it downloads every
+month of three OPM datasets, several files in parallel). Later runs are
 incremental: they record the OPM version used for every month, download only
 new or revised snapshots, and rebuild the report from the cached local CSVs.
 A typical monthly update therefore downloads one new month per dataset instead

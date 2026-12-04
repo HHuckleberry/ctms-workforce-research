@@ -24,8 +24,9 @@ What this does:
     5. Opens the finished report in your default browser
 
 No API key or account is needed anywhere in this - data.opm.gov's open data
-API is public with no authentication. The first pull takes roughly 15-20
-minutes. Later runs download only newly published months and rebuild all
+API is public with no authentication. The first pull downloads every month
+of three datasets (~160 files, several in parallel) and takes a few minutes
+on a good connection. Later runs download only newly published months and rebuild all
 derived outputs from the cached local extracts. Pass --full-refresh to
 intentionally replace the cache with a complete historical re-pull.
 """
